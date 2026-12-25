@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KARROT Game by MILDA AB</title>
+<meta name="description" content="KARROT Game is a small Swedish game studio. We think up, design and build our own games. The first one is The Last Game.">
+<meta name="theme-color" content="#0B0B0A">
+<meta property="og:title" content="KARROT Game by MILDA AB">
+<meta property="og:description" content="We make games. The first one is The Last Game: one endless run, driven by music.">
+<meta property="og:image" content="https://milko-ux.github.io/a/og.jpg">
+<meta property="og:url" content="https://milko-ux.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="a/icon.svg" type="image/svg+xml">
+<link rel="preload" href="a/fg-600SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="mark" viewBox="0 0 100 112"><g transform="rotate(32 50 58)"><path d="M32 49 C32 36 68 36 68 49 C68 66 57 89 52.5 98.5 C51.5 100.6 48.5 100.6 47.5 98.5 C43 89 32 66 32 49 Z"/><path d="M47.5 34.5 C37 27 34 13 39 1 C49 9 53 23 47.5 34.5 Z"/><path d="M52.5 34.5 C51 24 57 14 68 10 C71 21 64 31 52.5 34.5 Z"/></g></symbol></svg>
+<div id="probe" aria-hidden="true"></div>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<main>
+  <section class="step soil" data-step>
+    <div class="ground"></div>
+    <div class="hold">
+      <header>
+        <a class="brand" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg>karrot game</a>
+        <span class="by">by MILDA AB</span>
+      </header>
+      <svg class="flat" aria-hidden="true"><use href="#mark"/></svg>
+      <div class="say">
+        <h1>we make games.</h1>
+        <p>KARROT Game is a small studio in Sweden. We think up our own games, design them and build them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="step orange" data-step>
+    <div class="ground"></div>
+    <div class="hold"><div class="say">
+      <h2>it starts with an idea.</h2>
+      <p>Ours was to let a song be the level. This is that song, drawn straight from the audio file.</p>
+    </div></div>
+  </section>
+
+  <section class="step bone" data-step>
+    <div class="ground"></div>
+    <div class="hold"><div class="say">
+      <h2>then we build it.</h2>
+      <p>Characters, worlds, sound and code, piece by piece, until something looks back at you.</p>
+    </div></div>
+  </section>
+
+  <section class="step sky" data-step>
+    <div class="ground"><div></div></div>
+    <div class="hold"><div class="say">
+      <h2><img src="a/thelastgame.svg" alt="The Last Game" width="1000" height="170"></h2>
+      <p>One endless run, driven by music. Everything that can hit you lands on the beat, and the song never slows down.</p>
+      <p class="now">In testing now. Coming to iPhone and Android.</p>
+    </div></div>
+  </section>
+
+  <section class="plays">
+    <h2>this is how it plays.</h2>
+    <figure class="big"><img src="a/run1.webp" width="1800" height="900" loading="lazy" alt="The creature runs between rows of magenta clay hazards on a stone runway above the clouds, 257 metres in"></figure>
+    <figure><img src="a/run2.webp" width="1800" height="900" loading="lazy" alt="Rows of hazards and a gap in the runway, 50 metres in"></figure>
+    <figure><img src="a/run3.webp" width="1800" height="900" loading="lazy" alt="Hazards on both sides of the runway, 124 metres in"></figure>
+    <p>Real screens from the Android version. Three lives, one score: how far you got.</p>
+  </section>
+</main>
+
+<footer>
+  <svg class="giant" aria-hidden="true"><use href="#mark"/></svg>
+  <h2>say hello.</h2>
+  <a class="mail" href="mailto:milko@badingo.se">milko@badingo.se</a>
+  <div class="facts">
+    <p>KARROT Game is made by MILDA AB<br>Organisation number 559397-2317<br>Farsta, Sweden</p>
+    <p><a href="https://milko-ux.github.io/the-last-game-privacy/">The Last Game privacy policy</a></p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
