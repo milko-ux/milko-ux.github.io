@@ -1,4 +1,4 @@
-# KARROT Game, by MILDA AB
+# KARROT Games, by MILDA AB
 
 The studio's site: https://milko-ux.github.io/
 
